@@ -35,5 +35,7 @@ if __name__ == "__main__":
         }
     stops = get_stops(stops_params)
 
+    print(len(stops))
+    
     for s in stops[:5]:
         print(s["id"], s["attributes"]["name"])
